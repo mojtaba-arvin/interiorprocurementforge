@@ -1,18 +1,50 @@
-# GitHub Repository Bootstrap
+# InteriorProcurementForge
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Interior-design procurement workspace that turns photos, preferences, and budgets into design options, cost-aware material and product selections, sourcing choices, and coordinated project purchasing.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Planning an interior project involves more than choosing a visual style. Customers and designers need to relate photos, preferences, room requirements, budget limits, material choices, product sourcing, and purchasing decisions. These elements can be fragmented across inspiration boards, product catalogs, supplier conversations, and project notes.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+InteriorProcurementForge is an exploratory product concept for connecting design preferences and budget context with practical product/material selection, localized sourcing, and coordinated project purchasing.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+## Product capabilities to explore
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+- **Photo and preference intake:** organize customer-provided room photos, style preferences, requirements, and constraints.
+- **Design options:** translate the available context into interior-design directions and options for review.
+- **Budget-aware selection:** relate material and product choices to a stated project budget and visible cost assumptions.
+- **Material and product sourcing:** explore suitable products, materials, and supplier options in the target market.
+- **Localized supplier context:** account for local availability, supplier fit, and regional purchasing considerations where evidence exists.
+- **Procurement coordination:** organize selected items and purchasing steps across a project.
+- **Human and professional review:** let customers and qualified designers review and approve choices before purchasing or construction.
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+These are product discovery areas, not claims that design quality, cost savings, supplier availability, delivery outcomes, or procurement efficiency have been validated.
+
+## Product boundaries still to validate
+
+The concept is an interior-design procurement workspace, not a full architectural CAD suite or professional design-certification service. Design options are suggestions and do not establish structural, electrical, plumbing, fire-safety, accessibility, or building-code compliance.
+
+Budget-aware selections are not supplier quotes or guarantees of final price, stock, or delivery. Purchasing decisions require customer approval and confirmation from the relevant supplier. The initial customer segment, target geography, supplier model, and professional workflow remain open for discovery.
+
+Photos of private interiors and project budgets can be sensitive. Their use requires clear authorization, purpose limitation, appropriate access, and retention/deletion rules.
+
+## Product documentation
+
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+- [Project positioning](docs/project-positioning.md)
+
+## Repository guidance
+
+This repository's engineering and contribution requirements remain in force. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+No design model, provider, data model, supplier integration, architecture, deployment, implementation, or release decision is established by these product documents.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions and reusable baseline capabilities, not InteriorProcurementForge product functionality.
 
 ## Why this exists
 
